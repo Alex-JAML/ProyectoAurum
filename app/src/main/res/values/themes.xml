@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.ProyectoAurum" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Para Android 5.0+ -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <!-- Para Android 6.0+ -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+</resources>

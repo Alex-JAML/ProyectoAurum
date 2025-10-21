@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Aurum</string>
+    <!-- res/values/strings.xml -->
+    <string name="gasto">Gastos</string>
+    <string name="inicio_icon">Icono de inicio</string>
+
+    <string name="ingreso">Ingresos</string>
+    <string name="ahorros">Ahorros</string>
+    <string name="historial">Historial</string>
+    <string name="gasto_icon">Icono de gasto</string>
+    <string name="ingreso_icon">Icono de ingreso</string>
+    <string name="ahorros_icon">Icono de ahorros</string>
+    <string name="historial_icon">Icono de historial</string>
+
+    <!-- Dashboard Strings -->
+    <string name="configuracion">Configuración</string>
+    <string name="balance_total">Dinero actual</string>
+    <string name="valor_inicial">$0.00</string>
+    <string name="ingresos">Ingresos</string>
+    <string name="gastos">Gastos</string>
+    <string name="acciones_rapidas">Acciones Rápidas</string>
+    <string name="agregar_ingreso">Ingresos/Gastos</string>
+    <string name="agregar_gasto">Ahorros</string>
+    <string name="ver_historial">Ver Historial</string>
+    <string name="ver_reportes">Ver Reportes</string>
+    <string name="ultimas_transacciones">Últimas Transacciones</string>
+
+    <!-- Content Descriptions para accesibilidad -->
+    <string name="icono_ingreso">Icono de ingreso de dinero</string>
+    <string name="icono_gasto">Icono de gasto de dinero</string>
+    <string name="icono_historial">Icono de historial de transacciones</string>
+    <string name="icono_reportes">Icono de reportes financieros</string>
+
+    <!-- Para AddTransactionActivity -->
+    <string name="nueva_transaccion">Nueva Transacción</string>
+    <string name="tipo_transaccion">Tipo de Transacción</string>
+    <string name="monto">Monto</string>
+    <string name="categoria">Categoría</string>
+    <string name="descripcion_opcional">Descripción (Opcional)</string>
+    <string name="fecha">Fecha</string>
+    <string name="guardar_transaccion">GUARDAR TRANSACCIÓN</string>
+    <string name="hoy_fecha">Hoy: %s</string>
+
+    <!-- Categorías -->
+    <string-array name="categorias_gastos">
+        <item>Alimentación</item>
+        <item>Transporte</item>
+        <item>Vivienda</item>
+        <item>Entretenimiento</item>
+        <item>Salud</item>
+        <item>Educación</item>
+        <item>Ropa</item>
+        <item>Otros</item>
+    </string-array>
+
+    <string-array name="categorias_ingresos">
+        <item>Salario</item>
+        <item>Freelance</item>
+        <item>Inversiones</item>
+        <item>Regalo</item>
+        <item>Otros</item>
+    </string-array>
+
+    <string name="transaccion_guardada">Transacción guardada exitosamente</string>
+    <string name="error_guardar">Error al guardar: %s</string>
+    <string name="monto_obligatorio">El monto es obligatorio</string>
+    <string name="monto_valido">Ingresa un monto válido mayor a 0</string>
+    <string name="selecciona_categoria">Selecciona una categoría</string>
+
+    <string name="historial_transacciones">Historial de Transacciones</string>
+    <string name="filtrar_por">Filtrar por:</string>
+    <string name="todos">Todos</string>
+    <string name="solo_ingresos">Solo Ingresos</string>
+    <string name="solo_gastos">Solo Gastos</string>
+    <string name="ordenar_por">Ordenar por:</string>
+    <string name="mas_recientes">Más recientes primero</string>
+    <string name="mas_antiguos">Más antiguos primero</string>
+    <string name="monto_mayor">Monto mayor primero</string>
+    <string name="monto_menor">Monto menor primero</string>
+    <string name="mostrando_todas">Mostrando todas las %d transacciones</string>
+    <string name="mostrando_ingresos">Mostrando %d ingresos</string>
+    <string name="mostrando_gastos">Mostrando %d gastos</string>
+    <string name="no_transacciones">No hay transacciones registradas</string>
+    <string name="agregar_primera">Agrega tu primera transacción desde el Dashboard</string>
+
+    <string name="reportes_graficas">Reportes y Gráficas</string>
+    <string name="periodo_analisis">Período de Análisis</string>
+    <string name="resumen_financiero">Resumen Financiero</string>
+    <string name="total_ingresos">Total Ingresos:</string>
+    <string name="total_gastos">Total Gastos:</string>
+    <string name="balance">Balance:</string>
+    <string name="gastos_por_categoria">Gastos por Categoría</string>
+    <string name="ingresos_vs_gastos_mensuales">Ingresos vs Gastos Mensuales</string>
+
+    <!-- Períodos -->
+    <string-array name="periodos_reporte">
+        <item>Último mes</item>
+        <item>Últimos 3 meses</item>
+        <item>Últimos 6 meses</item>
+        <item>Este año</item>
+        <item>Todo el historial</item>
+    </string-array>
+
+
+
+</resources>

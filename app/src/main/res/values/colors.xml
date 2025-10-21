@@ -1,0 +1,10 @@
+<resources>
+    <color name="primaryColor">#1E88E5</color>      <!-- azul principal -->
+    <color name="secondaryColor">#43A047</color>    <!-- verde para ingresos -->
+    <color name="accentColor">#FF5722</color>       <!-- naranja para botones -->
+    <color name="primaryDarkColor">#1565C0</color>  <!-- azul oscuro -->
+    <color name="backgroundColor">#F5F5F5</color>   <!-- fondo general -->
+    <color name="gray">#757575</color>
+
+    <!-- textos secundarios -->
+</resources>

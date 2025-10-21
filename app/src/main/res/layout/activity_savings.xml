@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f5f5dc"
+    tools:context=".activities.SavingsActivity">
+
+    <!-- RECTÁNGULO SUPERIOR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#FFD700"
+        android:gravity="center" />
+
+    <!-- TÍTULO DEBAJO DEL RECTÁNGULO -->
+    <TextView
+        android:id="@+id/tvTituloSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ahorros"
+        android:textColor="#1A237E"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="top|center_horizontal">
+
+            <!-- Texto Dinero Ahorrado -->
+            <TextView
+                android:id="@+id/tvDineroAhorradoLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dinero ahorrado:"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"
+                android:gravity="start" />
+
+            <!-- Valor Dinero Ahorrado -->
+            <TextView
+                android:id="@+id/tvDineroAhorrado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="$0.00"
+                android:textColor="#388E3C"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:gravity="start"
+                android:layout_marginBottom="30dp" />
+
+            <!-- Sección Agregar Dinero -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <ImageButton
+                    android:id="@+id/btnAgregar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/ic_agregar"
+                    android:contentDescription="Agregar ahorro"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Agregar ahorro:"
+                    android:textSize="16sp"
+                    android:textColor="#000000"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp" />
+
+                <EditText
+                    android:id="@+id/etAgregar"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:hint="0.00"
+                    android:inputType="numberDecimal"
+                    android:padding="8dp"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Sección Quitar Dinero -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="40dp">
+
+                <ImageButton
+                    android:id="@+id/btnQuitar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/ic_quitar"
+                    android:contentDescription="Quitar ahorro"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quitar ahorro:"
+                    android:textSize="16sp"
+                    android:textColor="#000000"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp" />
+
+                <EditText
+                    android:id="@+id/etQuitar"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:hint="0.00"
+                    android:inputType="numberDecimal"
+                    android:padding="8dp"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Imagen centrada -->
+            <ImageView
+                android:id="@+id/imgAhorros"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/ic_ahorros"
+                android:layout_gravity="center_horizontal"
+                android:contentDescription="Imagen de ahorros"
+                android:scaleType="fitCenter" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- RECTÁNGULO INFERIOR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#FFD700" />
+</LinearLayout>
+
